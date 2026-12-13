@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 94" fill="url(#metal)" role="img" aria-label="Lineage II">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="0.05" y1="0" y2="1">
+      <stop stop-color="#b58a54"/><stop offset=".25" stop-color="#ffedc5"/>
+      <stop offset=".45" stop-color="#fff5da"/><stop offset=".66" stop-color="#e4bd7a"/>
+      <stop offset=".88" stop-color="#a17a4d"/><stop offset="1" stop-color="#ffe8ab"/>
+    </linearGradient>
+    <path id="pillar" d="M253 11q12 1 23-8c-5 7-6 10-6 16v50c0 7 2 14 6 22q-9-8-22-9v-1q8-1 8-8V20q0-7-9-8z"/>
+  </defs>
+  <path d="M1 10q16 4 35 1v1q-12 2-12 9v43c12 5 31 6 42 3-9 10-27 4-41 2q-12-2-22 4 9-9 11-11V24Q14 15 1 11Z"/>
+  <path d="M35 26h21v1q-7 0-7 6v22q0 6 7 6v1H35v-1q7 0 7-6V33q0-6-7-6ZM58 26h12l26 28V33q0-6-8-6v-1h18v1q-7 0-7 6v33L68 33v22q0 6 8 6v1H58v-1q7 0 7-6V32q-3-4-7-5Z"/>
+  <path id="e" d="M108 26h29l1 9h-1q-1-7-10-7h-5v14h6q6 0 6-5h1v13h-1q0-6-6-6h-6v11q0 5 5 5h3q7 0 11-9h1l-2 11h-32v-1q7 0 7-6V33q0-6-7-6Z"/>
+  <path fill-rule="evenodd" d="M140 62v-1q5-1 8-6l14-32 15 32q3 6 8 6v1h-21v-1q8 0 5-6l-2-5h-14l-2 5q-3 6 5 6v1Zm14-14h12l-6-14Z"/>
+  <path d="M216 28v10h-1c-2-7-7-11-14-11-18 0-18 34 0 34q5 0 8-2V49q0-5-7-5v-1h19v1q-5 0-5 5v10q-6 4-16 4c-29 0-28-38 0-38q9 0 16 3Z"/>
+  <use href="#e" x="112"/>
+  <use href="#pillar"/>
+  <use href="#pillar" transform="translate(552 0) scale(-1 1)"/>
+  <path d="M60 69q44-4 93 0c31 2 55-2 96-2-18 2-53 7-97 4s-77-2-92-2Z"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 34">
+  <defs>
+    <linearGradient id="gold"><stop stop-color="#a4723d" stop-opacity=".08"/><stop offset=".48" stop-color="#f8dca0"/><stop offset="1" stop-color="#ae7a3d"/></linearGradient>
+    <linearGradient id="ice" x1="0" x2=".2" y1="0" y2="1"><stop stop-color="white"/><stop offset=".4" stop-color="#8eeaff"/><stop offset="1" stop-color="#1459ad"/></linearGradient>
+    <g id="half">
+      <path fill="url(#gold)" d="m0 17 141-1 6-2 5 3-5 3-6-2z"/>
+      <path fill="#d2a268" d="M151 17c9-1 25-2 34-15-6 12-15 14-34 15ZM152 17q22 0 33 14-7-13-33-14Z"/>
+      <path fill="#fae2ad" d="m159 17 16-2 4 2-4 2ZM127 13q10 0 20 2h-12ZM166 21q-8 1-16 0l-3 2zM166 13q-8-1-16 0l-3-2z"/>
+      <circle cx="158" cy="17" r="1.8" fill="#ffe5a0"/>
+    </g>
+  </defs>
+  <use href="#half"/><use href="#half" transform="translate(370) scale(-1 1)"/>
+  <path d="m185 3 11 14-11 14-11-14Z" fill="#694123" stroke="#fbdf9e"/>
+  <path d="m185 7 7 10-7 10-7-10Z" fill="url(#ice)"/>
+  <path d="m185 7 0 16-7-6Z" fill="#e1fcff" opacity=".6"/>
+  <path d="m185 9 1 7 6 1-6 .5-1 6-1-6-6-.5 6-1Z" fill="white"/>
+</svg>

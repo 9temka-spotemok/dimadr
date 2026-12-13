@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1379.4 1254" width="1379.4" height="1254" fill="none" color-interpolation-filters="sRGB">
+  <defs>
+    <filter id="aura" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="bloom" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="rim"><feGaussianBlur stdDeviation="4"/></filter>
+    <radialGradient id="red">
+      <stop stop-color="#ff3310"/>
+      <stop offset=".24" stop-color="#ff0102" stop-opacity=".85"/>
+      <stop offset=".62" stop-color="#fb0008" stop-opacity=".41"/>
+      <stop offset="1" stop-color="#e1001c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#ffffde"/>
+      <stop offset=".072" stop-color="#ffecd3"/>
+      <stop offset=".23" stop-color="#ff7227" stop-opacity=".82"/>
+      <stop offset=".58" stop-color="#ff1600" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#fc0000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="charge" gradientUnits="userSpaceOnUse" x1="140" y1="220" x2="1050" y2="1000">
+      <stop stop-color="#ff1704" stop-opacity=".36"/>
+      <stop offset=".38" stop-color="#ff0015" stop-opacity=".65"/>
+      <stop offset=".78" stop-color="#ff0200"/>
+      <stop offset="1" stop-color="#ff0011" stop-opacity=".84"/>
+    </linearGradient>
+
+    <!-- Each pass follows the existing metalwork in the portrait. -->
+    <path id="arc" d="M136 225 Q216 369 362 530 C445 620 466 710 573 752
+      S701 785 769 855 Q824 926 945 910 L1140 937 1213 859"/>
+    <path id="edge" d="M131 217 239 365 318 430 373 511 418 535 472 600 487 651
+      Q554 735 673 758 L718 765 Q784 773 822 809
+      M143 244 Q212 383 332 532 L398 622 457 686 522 779 613 809 673 851 728 920
+      M737 715 805 769 845 822 868 876 831 908 786 897
+      M887 893 Q952 873 980 795 L1000 852 1042 841 1064 802 Q1079 875 1120 843 L1148 852 1223 797
+      M884 1071 908 961 953 903 1042 840 1007 914 961 983 907 1033 886 1075
+      M1044 1028 1100 967 1142 946 1208 885 1159 979 1065 1048"/>
+    <path id="thorns" d="M222 291 294 407 M349 406 379 492 M401 407 440 547
+      M729 580 Q777 648 798 733 M815 594 869 687 905 781
+      M902 774 Q939 775 950 731 Q1002 746 1028 732 Q1047 776 1106 765 Q1095 810 1155 839"/>
+    <path id="veins" d="M176 300 231 371 269 394 317 441 M293 413 364 500 377 516 399 526
+      M407 534 444 582 461 595 475 628 M471 634 511 682 553 720 580 727
+      M558 736 605 755 624 775 658 784 691 822 727 837 749 864
+      M440 662 491 705 506 717 551 740 577 765 601 776 622 800
+      M647 751 670 762 701 768 740 784 765 811
+      M743 786 Q791 758 821 804 L839 834 820 819 786 811
+      M780 853 814 864 778 879 813 899 850 912
+      M917 1013 950 942 974 912 1044 838 1017 889 988 934 963 970
+      M974 912 974 941 950 966 923 1005 M1119 844 1110 911 1099 963 1064 983
+      M1080 1013 1136 963 1178 923 1150 966 1125 991 1076 1025"/>
+    <path id="wisps" d="M405 549 Q362 517 355 488 T314 421 Q364 455 366 485 T405 549
+      M641 752 Q591 734 588 694 T503 625 Q580 642 595 690 T641 752
+      M843 784 Q769 722 769 667 Q767 621 698 582 Q773 607 780 657 T843 784
+      M885 763 Q859 726 870 684 T820 572 Q884 617 882 676 T885 763
+      M943 756 Q957 702 916 681 Q964 690 943 756
+      M1056 782 Q1162 728 1164 675 Q1177 738 1056 782
+      M1100 813 Q1147 767 1210 779 Q1150 786 1100 813Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g filter="url(#aura)">
+      <use xlink:href="#arc" stroke="url(#charge)" stroke-width="134"/>
+      <path d="M500 685 731 834 983 927 1153 915" stroke="#ff0005" stroke-width="171" opacity=".62"/>
+    </g>
+    <ellipse cx="903" cy="887" rx="340" ry="278" fill="url(#red)" opacity=".65"/>
+    <g filter="url(#bloom)">
+      <use xlink:href="#edge" stroke="url(#charge)" stroke-width="45"/>
+      <use xlink:href="#thorns" stroke="#ff153e" stroke-width="28"/>
+      <use xlink:href="#wisps" fill="#8441ff" stroke="#6237ff" stroke-width="14"/>
+    </g>
+    <g filter="url(#rim)">
+      <use xlink:href="#wisps" fill="#ab7aff" opacity=".72"/>
+      <use xlink:href="#thorns" stroke="#ff715d" stroke-width="6"/>
+      <use xlink:href="#edge" stroke="#ff2209" stroke-width="11"/>
+      <use xlink:href="#veins" stroke="#ff3112" stroke-width="13"/>
+    </g>
+    <use xlink:href="#wisps" fill="#e9baff" opacity=".26"/>
+    <use xlink:href="#veins" stroke="#ffaf75" stroke-width="2.8" opacity=".88"/>
+    <path fill="#fff0b4" d="m1043 839-65 81-31 31 22-38zM745 787q55-33 77 17-28-39-77-17
+      M486 655l68 64 29 10-27-6zM244 376l-75-98 59 84z"/>
+    <g fill="url(#flare)">
+      <circle cx="488" cy="655" r="44"/>
+      <circle cx="785" cy="784" r="57"/>
+      <circle cx="980" cy="912" r="97"/>
+      <circle cx="1138" cy="960" r="44"/>
+    </g>
+  </g>
+</svg>

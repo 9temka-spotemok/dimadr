@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#180f15">
+  <meta name="description" content="С днём рождения, Дима! Dev достиг 39-го уровня. До второй профессии остался всего один.">
+  <title>С днём рождения, Дима! — Dev • 39-й уровень</title>
+  <link rel="icon" href="assets/gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="music.js"></script>
+  <script defer src="card.js"></script>
+  <noscript>
+    <style>
+      .card button, .reward button { display: none }
+      dialog.reward { display: block; position: relative; margin: 0 auto 2rem; max-height: none }
+    </style>
+  </noscript>
+</head>
+<body>
+<main>
+  <section class="card" id="start" aria-labelledby="greeting-title">
+    <div class="scenery">
+      <picture>
+        <source media="(max-aspect-ratio: 11/10)" srcset="assets/giran-square.webp">
+        <img class="harbor" src="assets/giran.webp" alt="Порт Гирана на закате. У причалов парусник, над маяком летит дирижабль." width="1672" height="941" fetchpriority="high">
+      </picture>
+      <div class="archer">
+        <img src="assets/dev.webp" alt="Тёмный эльф Dev в чёрной броне. В руке красным светится лук, заточенный на +16." width="1254" height="1254" fetchpriority="high">
+      </div>
+    </div>
+    <div class="sparks" aria-hidden="true"></div>
+
+    <header class="masthead">
+      <img class="wordmark" src="assets/lineage.svg" width="300" height="94" alt="Lineage II">
+      <button class="sound" type="button" aria-label="Музыка Диона — Shepard’s Flute" title="Включить музыку Диона" aria-pressed="false">
+        <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor" stroke-width="1.1"/>
+          <path class="off" d="m21 13 6 6m0-6-6 6"/>
+          <path class="on" d="M21 11q5 5 0 10M24 7q9 9 0 18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="nickname">
+      <span>Dev</span>
+    </div>
+
+    <div class="greeting">
+      <div class="level" aria-label="39-й уровень" role="img">
+        <img src="assets/crest.webp" width="1040" height="433" alt="">
+        <div class="rank" data-ui="level" aria-hidden="true"><span>LVL</span><strong>39</strong></div>
+      </div>
+      <h1 id="greeting-title">С днём рождения,<br><span>Дима!</span></h1>
+      <img class="divider" src="assets/divider.svg" alt="" width="370" height="34">
+      <p class="profession">Ещё один уровень — и вторая профа твоя!
+        <strong>
+          <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+            <path d="M3 3q8 4 14 5L27 9l2 11q1 7 4 13l-2-2q-5-6-5-13l-1-7-7-1Q9 9 3 3Z"/>
+            <path d="M3 3q10 3 17 2 5 0 7 4l-1 1-4-2Q10 10 3 3ZM33 33q-3-10-2-17 0-5-4-7l-1 1 2 4q-2 12 5 19Z"/>
+            <path d="M4 4 32 32M7 29 31 5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <path d="m34 2-4 9-1-4-4-1zM10 26 9 22l-5 5v4l5 1 5-6z"/>
+          </svg>
+          Призрачный Рейнджер
+        </strong>
+      </p>
+      <button class="action open" type="button" aria-haspopup="dialog" aria-controls="reward">
+        <span class="chest" aria-hidden="true"><img src="assets/chest.webp" width="980" height="490" alt=""></span>
+        <span class="action-label">Открыть сундук</span>
+      </button>
+    </div>
+    <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="notice" role="status"></div>
+    <a class="travel" href="#family" aria-label="Дальше — пожелание для семьи"></a>
+  </section>
+
+  <section class="wish family" id="family" aria-labelledby="family-title">
+    <div class="art">
+      <img src="assets/family.webp" width="1536" height="1024" alt="В цветущем саду призывательница делится магией с белой кошкой в розовом платье. От её ладони к лапке тянется золотая нить.">
+    </div>
+    <div class="copy">
+      <h2 id="family-title">Семейный баф</h2>
+      <p>Дима, желаю тебе <strong>шарить свои лучшие статы</strong> с&nbsp;любимой семьёй так&nbsp;же легко, как&nbsp;саммонер делится ими с&nbsp;питомцем.</p>
+      <p>И&nbsp;пусть за&nbsp;каждое объятие сила, мудрость и&nbsp;удача возвращаются к&nbsp;тебе вдвойне!</p>
+    </div>
+    <a class="travel" href="#party" aria-label="Дальше — пожелание от друзей"></a>
+  </section>
+
+  <section class="wish party" id="party" aria-labelledby="party-title">
+    <div class="art">
+      <img src="assets/party.webp" width="1536" height="1024" alt="Три лучника на крепостной стене. В центре тёмный эльф Dev, слева от него светлая эльфийка classic, справа человек delyngah.">
+      <div class="nickname light-elf"><span>classic</span></div>
+      <div class="nickname dark-elf"><span>Dev</span></div>
+      <div class="nickname human"><span>delyngah</span></div>
+    </div>
+    <div class="copy">
+      <h2 id="party-title">Своя пати</h2>
+      <p>Пусть друзья всегда <strong>бьют в&nbsp;ассист</strong>&nbsp;— и&nbsp;в&nbsp;игре, и&nbsp;в&nbsp;реальной жизни.</p>
+      <p>А&nbsp;на&nbsp;твоё «Кто со&nbsp;мной?» пусть у&nbsp;них будет только один вопрос&nbsp;— «Куда летим?»</p>
+    </div>
+    <a class="travel" href="#forge" aria-label="Дальше — пожелание о работе"></a>
+  </section>
+
+  <section class="wish forge" id="forge" aria-labelledby="forge-title">
+    <div class="art">
+      <img src="assets/forge.webp" width="1536" height="1024" alt="Гном amaterassu бьёт молотком по компьютеру. Из треснувшего монитора вместе с искрами вылетает золотая адена.">
+      <div class="nickname dwarf"><span>amaterassu</span></div>
+    </div>
+    <div class="copy">
+      <h2 id="forge-title">Адена рекой</h2>
+      <p>Дима, пусть твои сотрудники всегда <strong>приносят прибыль!</strong></p>
+      <p>А&nbsp;у&nbsp;amaterassu пусть с&nbsp;каждого удара молотком по&nbsp;компу выпадает целый мешок адены!</p>
+    </div>
+    <a class="travel return" href="#start" aria-label="Вернуться к началу открытки"></a>
+  </section>
+</main>
+
+  <dialog class="reward" id="reward" aria-labelledby="reward-title">
+    <div class="letter">
+      <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <button class="close" type="button" aria-label="Закрыть" title="Закрыть">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>
+      </button>
+      <div class="chest unlocked" aria-hidden="true"><img src="assets/chest.webp" width="980" height="490" alt=""></div>
+      <h2 id="reward-title">Благословение клана</h2>
+      <img class="divider" src="assets/divider.svg" alt="" width="370" height="34">
+      <p>Дима, пусть здоровья хватит на&nbsp;сотню рейдов, а&nbsp;удачи&nbsp;— на&nbsp;заточку до&nbsp;+16 с&nbsp;первой попытки!</p>
+      <p>И&nbsp;пусть твоя пати почаще собирается в&nbsp;полном составе. Особенно в&nbsp;реале, за&nbsp;одним большим столом.</p>
+      <button class="action accept" type="button" autofocus>Принять баф</button>
+    </div>
+  </dialog>
+  <audio id="dion" loop preload="metadata" src="assets/dion.mp3" aria-label="Bill Brown — Shepard’s Flute"></audio>
+</body>
+</html>

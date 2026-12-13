@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fce4b1"/><stop offset=".14" stop-color="#c99453"/><stop offset=".3" stop-color="#fddea6"/><stop offset=".53" stop-color="#986938"/><stop offset=".65" stop-color="#f1bf73"/><stop offset=".86" stop-color="#ac7740"/><stop offset="1" stop-color="#ffe4aa"/>
+    </linearGradient>
+    <linearGradient id="garnet" x2="0" y2="1">
+      <stop stop-color="#e88854"/><stop offset=".08" stop-color="#9b382e"/>
+      <stop offset=".52" stop-color="#751827"/><stop offset=".88" stop-color="#48091a"/><stop offset="1" stop-color="#b74737"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff2c7"/><stop offset=".28" stop-color="#fd9765" stop-opacity=".5"/><stop offset="1" stop-color="#df4324" stop-opacity="0"/></radialGradient>
+    <path id="panel" d="M37 9H365Q368 20 380 23L383 36 391 44 383 52 380 65Q368 68 365 79H37Q34 68 22 65L19 52 11 44 19 36 22 23Q34 20 37 9Z"/>
+    <g id="edge">
+      <path d="M1 44C22 23 23 6 36 6H68L41 9Q32 17 32 27L23 43Z" fill="#573516" stroke="#f8d687"/>
+      <path d="M1 44C22 65 23 82 36 82H68L41 79Q32 71 32 61L23 45Z" fill="#573516" stroke="#ca9658"/>
+      <path fill="url(#gold)" d="M1 44Q22 31 27 16L25 33Q31 14 43 12L77 13Q44 13 38 19L27 39 48 44 27 49 38 69Q44 75 77 75L43 76Q31 74 25 55L27 72Q22 57 1 44Z"/>
+      <path fill="#531316" stroke="#efc981" stroke-width="1.5" d="M6 44 22 31 36 44 22 57Z"/>
+      <path fill="#ff8f5e" d="M12 44 22 35 31 44 22 53Z"/>
+      <path fill="#a81717" d="M12 44H31L22 53Z"/>
+      <path fill="#fff6c1" d="M18 44 22 39 25 44 22 49Z"/>
+      <path fill="#d2a368" d="M40 43Q38 27 54 20C40 29 47 36 40 43ZM40 45Q38 61 54 68C40 59 47 52 40 45Z"/>
+    </g>
+  </defs>
+  <use href="#panel" stroke="#160e08" stroke-width="9"/>
+  <use href="#panel" stroke="url(#gold)" stroke-width="7"/>
+  <use href="#panel" stroke="#482913" stroke-width="2" fill="url(#garnet)"/>
+  <use href="#panel" stroke="#ffe8ad" stroke-width=".9" fill="none" transform="translate(6 3.1) scale(.97 .93)"/>
+  <ellipse cx="201" cy="12" rx="162" ry="15" fill="url(#light)" opacity=".42"/>
+  <ellipse cx="201" cy="74" rx="152" ry="10" fill="url(#light)" opacity=".34"/>
+  <use href="#edge"/><use href="#edge" transform="translate(402) scale(-1 1)"/>
+  <path fill="#ffefbf" d="M59 6 201 4 343 6 201 7Z"/>
+</svg>
